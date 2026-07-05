@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Javeria Imran | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7ff;
+    color:#333;
+}
+
+/* Navbar */
+
+nav{
+    position:sticky;
+    top:0;
+    background:rgba(255,255,255,0.9);
+    backdrop-filter:blur(10px);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 10%;
+    box-shadow:0 2px 15px rgba(0,0,0,0.08);
+    z-index:100;
+}
+
+.logo{
+    font-size:1.3rem;
+    font-weight:700;
+    color:#5b4bff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#444;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#5b4bff;
+}
+
+/* Hero */
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:40px 20px;
+    background:linear-gradient(135deg,#5b4bff,#8b5cf6);
+    color:white;
+}
+
+.hero-content{
+    max-width:800px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.hero h2{
+    font-weight:400;
+    margin-bottom:20px;
+    opacity:0.9;
+}
+
+.hero p{
+    font-size:1.1rem;
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:14px 30px;
+    background:white;
+    color:#5b4bff;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+}
+
+/* Sections */
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+section{
+    padding:90px 0;
+}
+
+.title{
+    text-align:center;
+    font-size:2rem;
+    margin-bottom:50px;
+    color:#5b4bff;
+}
+
+/* Cards */
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:35px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+/* Skills */
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.skill{
+    background:linear-gradient(135deg,#5b4bff,#8b5cf6);
+    color:white;
+    padding:14px 22px;
+    border-radius:30px;
+    font-weight:500;
+}
+
+/* Project */
+
+.project{
+    text-align:center;
+}
+
+.project h3{
+    margin-bottom:15px;
+}
+
+.project a{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    border-radius:30px;
+    background:#5b4bff;
+    color:white;
+    text-decoration:none;
+}
+
+.project a:hover{
+    background:#4834d4;
+}
+
+/* Contact */
+
+.contact{
+    text-align:center;
+}
+
+.email{
+    font-size:1.1rem;
+    color:#5b4bff;
+    font-weight:600;
+}
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        gap:15px;
+    }
+
+    .hero h1{
+        font-size:2.7rem;
+    }
+
+    .hero h2{
+        font-size:1.1rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Javeria Imran</div>
+
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Javeria Imran</h1>
+        <h2>Aspiring IT & AI Learner</h2>
+
+        <p>
+            Passionate about technology, programming, and continuous
+            learning. Building skills in IT, Python, and problem solving
+            while working toward a future in Artificial Intelligence.
+        </p>
+
+        <a href="#contact" class="btn">Get In Touch</a>
+    </div>
+</section>
+
+<div class="container">
+
+    <section id="about">
+        <h2 class="title">About Me</h2>
+
+        <div class="card">
+            Curious and driven, I enjoy solving problems, learning new
+            technologies, and improving my skills every day. I believe
+            that consistency and self-improvement turn goals into reality.
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2 class="title">Skills</h2>
+
+        <div class="skills">
+            <div class="skill">Python Basics</div>
+            <div class="skill">Programming</div>
+            <div class="skill">IT Concepts</div>
+            <div class="skill">Problem Solving</div>
+            <div class="skill">Logical Thinking</div>
+            <div class="skill">Self Learning</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2 class="title">Projects</h2>
+
+        <div class="card project">
+            <h3>Snake Game</h3>
+
+            <p>
+                A Python-based game project developed to improve
+                programming skills, logical thinking, and problem solving.
+            </p>
+
+            <a href="https://snake-game-106747676665.asia-southeast1.run.app" target="_blank">
+                View Project
+            </a>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="title">Contact</h2>
+
+        <div class="card contact">
+            <p>Email</p>
+            <p class="email">imran73ahmed@gmail.com</p>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    © 2026 Javeria Imran • Aspiring IT & AI Learner
+</footer>
+
+</body>
+</html>
